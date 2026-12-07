@@ -8,3 +8,5 @@ authors:
     affiliation: "Université de Moncton"
     orcid: "https://orcid.org/0000-0002-5320-1012"
 license: MIT
+doi: 10.5281/zenodo.24957133
+repository-code: "https://github.com/hamamh66/fpga-ad-subject-level-audit"

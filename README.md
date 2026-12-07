@@ -1,5 +1,7 @@
 # Subject-level audit of 4-bit CNN experts for Alzheimer's disease classification on Zynq-7000
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24957133.svg)](https://doi.org/10.5281/zenodo.24957133)
+
 Code, aggregate results and implementation reports for a participant-level re-evaluation of three binary
 convolutional experts (CN vs AD, CN vs MCI, MCI vs AD) with 4-bit weights on 2.5D structural-MRI slices,
 intended for an entry-level Zynq-7000 FPGA.
@@ -48,6 +50,11 @@ python scripts/verify_numbers.py
 The images come from the Alzheimer's Disease Neuroimaging Initiative (ADNI, adni.loni.usc.edu) and are available to
 approved applicants under the ADNI Data Use Agreement. Images, participant identifiers and data partitions are not
 redistributed here; the notebook regenerates the partitions from the images.
+
+## Citation
+
+Hamam, H. (2026). *Subject-level audit of 4-bit CNN experts for Alzheimer's disease classification on Zynq-7000: code,
+aggregate results and implementation reports* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24957134
 
 ## Licence
 
