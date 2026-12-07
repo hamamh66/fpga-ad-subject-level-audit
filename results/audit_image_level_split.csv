@@ -1,0 +1,7 @@
+task,order,n_train,n_val,val_class0,val_class1,subjects_train,subjects_val,subjects_in_both,val_images_subject_in_train,frac_val_images_subject_in_train
+CN_vs_AD,listdir,772,194,150,44,180,123,121,187,0.9639175257731959
+CN_vs_AD,sorted,772,194,150,44,180,123,121,187,0.9639175257731959
+CN_vs_MCI,listdir,742,186,150,36,162,116,115,181,0.9731182795698925
+CN_vs_MCI,sorted,742,186,150,36,162,116,115,181,0.9731182795698925
+MCI_vs_AD,listdir,318,80,36,44,75,53,53,80,1.0
+MCI_vs_AD,sorted,318,80,36,44,75,53,53,80,1.0

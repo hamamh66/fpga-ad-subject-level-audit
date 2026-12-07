@@ -1,0 +1,21 @@
+{
+ "title": "Subject-level audit of 4-bit CNN experts for Alzheimer's disease classification on Zynq-7000: code, aggregate results and implementation reports",
+ "upload_type": "software",
+ "creators": [
+  {
+   "name": "Hamam, Habib",
+   "affiliation": "Université de Moncton",
+   "orcid": "0000-0002-5320-1012"
+  }
+ ],
+ "license": "MIT",
+ "keywords": [
+  "Alzheimer's disease",
+  "data leakage",
+  "FPGA",
+  "quantisation-aware training",
+  "integer-only inference",
+  "reproducibility"
+ ],
+ "description": "Notebook, aggregate results and implementation reports for a participant-level re-evaluation of three binary 4-bit convolutional experts for Alzheimer's disease classification on 2.5D MRI slices, targeted at a Zynq-7000 FPGA."
+}
